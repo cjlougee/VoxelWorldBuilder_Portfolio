@@ -1,0 +1,257 @@
+{
+    "examples": [
+        {
+            "name": "Cabin by Lake",
+            "prompt": "a small cabin by a lake",
+            "scene": {
+                "terrain": {
+                    "noiseScale": 0.08,
+                    "maxTerrainHeight": 10,
+                    "octaves": 3,
+                    "persistence": 0.5,
+                    "lacunarity": 2.0,
+                    "seed": 42,
+                    "useRandomSeed": false,
+                    "generateCaves": false,
+                    "caveFrequency": 0.05,
+                    "caveThreshold": 0.5,
+                    "generateWater": true,
+                    "waterLevel": 4,
+                    "generateTrees": true,
+                    "treeDensity": 0.03,
+                    "minTreeHeight": 4,
+                    "maxTreeHeight": 7,
+                    "generateRocks": true,
+                    "rockDensity": 0.01,
+                    "features": [
+                        {"type": "lake", "location": "south", "intensity": 0.8}
+                    ]
+                },
+                "structures": [
+                    {
+                        "type": "cabin",
+                        "placement": {
+                            "constraint": "near_water",
+                            "preference": "north",
+                            "x": 0,
+                            "z": 0
+                        },
+                        "rotation": 0,
+                        "interior": {
+                            "width": 8,
+                            "depth": 10,
+                            "height": 5,
+                            "style": "rustic",
+                            "walls": "wood_panels",
+                            "floor": "wood_planks",
+                            "ceiling": "wood",
+                            "furniture": [
+                                {"type": "bed", "wall": "north", "position": "east", "style": "simple", "span": "", "rotation": 0, "count": 1, "arrangement": ""},
+                                {"type": "table", "wall": "", "position": "center", "style": "small", "span": "", "rotation": 0, "count": 1, "arrangement": ""},
+                                {"type": "chair", "wall": "", "position": "center", "style": "simple", "span": "", "rotation": 0, "count": 2, "arrangement": "around_table"}
+                            ],
+                            "props": [
+                                {"type": "fireplace", "wall": "west", "position": "center", "state": "lit", "count": 1},
+                                {"type": "chest", "wall": "", "position": "southwest", "state": "", "count": 1}
+                            ],
+                            "openings": [
+                                {"type": "door", "wall": "south", "position": "center", "style": "single", "width": 0, "height": 0},
+                                {"type": "window", "wall": "east", "position": "center", "style": "medium", "width": 0, "height": 0}
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "name": "Tower on Hill",
+            "prompt": "a wizard tower on a hill",
+            "scene": {
+                "terrain": {
+                    "noiseScale": 0.1,
+                    "maxTerrainHeight": 12,
+                    "octaves": 3,
+                    "persistence": 0.5,
+                    "lacunarity": 2.0,
+                    "seed": 123,
+                    "useRandomSeed": false,
+                    "generateCaves": false,
+                    "caveFrequency": 0.05,
+                    "caveThreshold": 0.5,
+                    "generateWater": false,
+                    "waterLevel": 0,
+                    "generateTrees": true,
+                    "treeDensity": 0.02,
+                    "minTreeHeight": 4,
+                    "maxTreeHeight": 6,
+                    "generateRocks": true,
+                    "rockDensity": 0.02,
+                    "features": [
+                        {"type": "hill", "location": "center", "intensity": 0.9}
+                    ]
+                },
+                "structures": [
+                    {
+                        "type": "tower",
+                        "placement": {
+                            "constraint": "on_hill",
+                            "preference": "center",
+                            "x": 0,
+                            "z": 0
+                        },
+                        "rotation": 0,
+                        "interior": {
+                            "width": 6,
+                            "depth": 6,
+                            "height": 10,
+                            "style": "fantasy",
+                            "walls": "stone_brick",
+                            "floor": "stone_floor",
+                            "ceiling": "stone",
+                            "furniture": [
+                                {"type": "desk", "wall": "north", "position": "center", "style": "simple", "span": "", "rotation": 0, "count": 1, "arrangement": ""},
+                                {"type": "bookshelf", "wall": "west", "position": "", "style": "", "span": "full", "rotation": 0, "count": 1, "arrangement": ""},
+                                {"type": "chair", "wall": "", "position": "north", "style": "simple", "span": "", "rotation": 180, "count": 1, "arrangement": ""}
+                            ],
+                            "props": [
+                                {"type": "candle", "wall": "", "position": "north", "state": "", "count": 2},
+                                {"type": "torch", "wall": "east", "position": "center", "state": "", "count": 1},
+                                {"type": "torch", "wall": "south", "position": "center", "state": "", "count": 1}
+                            ],
+                            "openings": [
+                                {"type": "door", "wall": "south", "position": "center", "style": "archway", "width": 0, "height": 0},
+                                {"type": "window", "wall": "north", "position": "center", "style": "arched", "width": 0, "height": 0}
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "name": "Cottage in Clearing",
+            "prompt": "a cozy cottage in a forest clearing",
+            "scene": {
+                "terrain": {
+                    "noiseScale": 0.07,
+                    "maxTerrainHeight": 8,
+                    "octaves": 3,
+                    "persistence": 0.5,
+                    "lacunarity": 2.0,
+                    "seed": 456,
+                    "useRandomSeed": false,
+                    "generateCaves": false,
+                    "caveFrequency": 0.05,
+                    "caveThreshold": 0.5,
+                    "generateWater": false,
+                    "waterLevel": 0,
+                    "generateTrees": true,
+                    "treeDensity": 0.06,
+                    "minTreeHeight": 5,
+                    "maxTreeHeight": 8,
+                    "generateRocks": true,
+                    "rockDensity": 0.01,
+                    "features": [
+                        {"type": "clearing", "location": "center", "intensity": 0.7}
+                    ]
+                },
+                "structures": [
+                    {
+                        "type": "cottage",
+                        "placement": {
+                            "constraint": "in_clearing",
+                            "preference": "center",
+                            "x": 0,
+                            "z": 0
+                        },
+                        "rotation": 0,
+                        "interior": {
+                            "width": 12,
+                            "depth": 10,
+                            "height": 5,
+                            "style": "rustic",
+                            "walls": "plaster",
+                            "floor": "wood_planks",
+                            "ceiling": "wood",
+                            "furniture": [
+                                {"type": "bed", "wall": "north", "position": "west", "style": "simple", "span": "", "rotation": 0, "count": 1, "arrangement": ""},
+                                {"type": "table", "wall": "", "position": "center", "style": "small", "span": "", "rotation": 0, "count": 1, "arrangement": ""},
+                                {"type": "chair", "wall": "", "position": "center", "style": "simple", "span": "", "rotation": 0, "count": 4, "arrangement": "around_table"},
+                                {"type": "bookshelf", "wall": "east", "position": "", "style": "", "span": "partial", "rotation": 0, "count": 1, "arrangement": ""}
+                            ],
+                            "props": [
+                                {"type": "fireplace", "wall": "north", "position": "center", "state": "lit", "count": 1},
+                                {"type": "rug", "wall": "", "position": "center", "state": "", "count": 1},
+                                {"type": "painting", "wall": "west", "position": "center", "state": "", "count": 1}
+                            ],
+                            "openings": [
+                                {"type": "door", "wall": "south", "position": "center", "style": "single", "width": 0, "height": 0},
+                                {"type": "window", "wall": "east", "position": "center", "style": "medium", "width": 0, "height": 0},
+                                {"type": "window", "wall": "west", "position": "center", "style": "medium", "width": 0, "height": 0}
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "name": "Dungeon Entrance",
+            "prompt": "a dungeon entrance built into a mountainside",
+            "scene": {
+                "terrain": {
+                    "noiseScale": 0.12,
+                    "maxTerrainHeight": 14,
+                    "octaves": 4,
+                    "persistence": 0.5,
+                    "lacunarity": 2.0,
+                    "seed": 789,
+                    "useRandomSeed": false,
+                    "generateCaves": true,
+                    "caveFrequency": 0.06,
+                    "caveThreshold": 0.52,
+                    "generateWater": false,
+                    "waterLevel": 0,
+                    "generateTrees": true,
+                    "treeDensity": 0.01,
+                    "minTreeHeight": 4,
+                    "maxTreeHeight": 6,
+                    "generateRocks": true,
+                    "rockDensity": 0.03,
+                    "features": [
+                        {"type": "hill", "location": "north", "intensity": 0.8}
+                    ]
+                },
+                "structures": [
+                    {
+                        "type": "dungeon_entrance",
+                        "placement": {
+                            "constraint": "on_hill",
+                            "preference": "north",
+                            "x": 0,
+                            "z": 0
+                        },
+                        "rotation": 180,
+                        "interior": {
+                            "width": 10,
+                            "depth": 8,
+                            "height": 6,
+                            "style": "dungeon",
+                            "walls": "stone_brick",
+                            "floor": "stone_floor",
+                            "ceiling": "stone",
+                            "furniture": [],
+                            "props": [
+                                {"type": "torch", "wall": "east", "position": "center", "state": "", "count": 1},
+                                {"type": "torch", "wall": "west", "position": "center", "state": "", "count": 1},
+                                {"type": "barrel", "wall": "", "position": "northeast", "state": "", "count": 2},
+                                {"type": "crate", "wall": "", "position": "northwest", "state": "", "count": 1}
+                            ],
+                            "openings": [
+                                {"type": "door", "wall": "south", "position": "center", "style": "archway", "width": 0, "height": 0}
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

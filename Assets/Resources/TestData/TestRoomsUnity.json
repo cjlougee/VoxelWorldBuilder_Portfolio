@@ -1,0 +1,212 @@
+{
+    "examples": [
+        {
+            "name": "Opening Test Room",
+            "prompt": "room with doors and windows to test openings",
+            "room": {
+                "width": 16,
+                "depth": 16,
+                "height": 6,
+                "style": "medieval",
+                "walls": "stone_brick",
+                "floor": "wood_planks",
+                "ceiling": "wood",
+                "furniture": [
+                    {"type": "table", "wall": "", "position": "center", "style": "large", "span": "", "rotation": 0, "count": 1, "arrangement": ""}
+                ],
+                "props": [
+                    {"type": "torch", "wall": "west", "position": "center", "state": "", "count": 1}
+                ],
+                "openings": [
+                    {"type": "door", "wall": "south", "position": "center", "style": "single", "width": 0, "height": 0},
+                    {"type": "door", "wall": "north", "position": "center", "style": "double", "width": 0, "height": 0},
+                    {"type": "window", "wall": "east", "position": "center", "style": "medium", "width": 0, "height": 0},
+                    {"type": "window", "wall": "west", "position": "left", "style": "small", "width": 0, "height": 0},
+                    {"type": "window", "wall": "west", "position": "right", "style": "small", "width": 0, "height": 0}
+                ]
+            }
+        },
+        {
+            "name": "Chairs Around Table",
+            "prompt": "dining room with chairs arranged around a central table",
+            "room": {
+                "width": 18,
+                "depth": 18,
+                "height": 7,
+                "style": "medieval",
+                "walls": "wood_panels",
+                "floor": "wood_dark",
+                "ceiling": "wood",
+                "furniture": [
+                    {"type": "table", "wall": "", "position": "center", "style": "large", "span": "", "rotation": 0, "count": 1, "arrangement": ""},
+                    {"type": "chair", "wall": "", "position": "center", "style": "simple", "span": "", "rotation": 0, "count": 4, "arrangement": "around_table"}
+                ],
+                "props": [
+                    {"type": "chandelier", "wall": "", "position": "center", "state": "", "count": 1},
+                    {"type": "rug", "wall": "", "position": "center", "state": "", "count": 1}
+                ],
+                "openings": [
+                    {"type": "door", "wall": "south", "position": "center", "style": "archway", "width": 0, "height": 0}
+                ]
+            }
+        },
+        {
+            "name": "Rotated Furniture Test",
+            "prompt": "room with furniture rotated different directions",
+            "room": {
+                "width": 20,
+                "depth": 20,
+                "height": 6,
+                "style": "rustic",
+                "walls": "plaster",
+                "floor": "wood_planks",
+                "ceiling": "wood",
+                "furniture": [
+                    {"type": "bed", "wall": "north", "position": "west", "style": "simple", "span": "", "rotation": 0, "count": 1, "arrangement": ""},
+                    {"type": "bed", "wall": "east", "position": "center", "style": "simple", "span": "", "rotation": 90, "count": 1, "arrangement": ""},
+                    {"type": "chair", "wall": "", "position": "southwest", "style": "simple", "span": "", "rotation": 0, "count": 1, "arrangement": ""},
+                    {"type": "chair", "wall": "", "position": "southeast", "style": "simple", "span": "", "rotation": 270, "count": 1, "arrangement": ""},
+                    {"type": "desk", "wall": "west", "position": "center", "style": "simple", "span": "", "rotation": 0, "count": 1, "arrangement": ""}
+                ],
+                "props": [
+                    {"type": "torch", "wall": "north", "position": "center", "state": "", "count": 1}
+                ],
+                "openings": [
+                    {"type": "door", "wall": "south", "position": "center", "style": "single", "width": 0, "height": 0}
+                ]
+            }
+        },
+        {
+            "name": "New Props Showcase",
+            "prompt": "room showcasing new prop types",
+            "room": {
+                "width": 22,
+                "depth": 22,
+                "height": 8,
+                "style": "fantasy",
+                "walls": "stone_brick",
+                "floor": "stone_floor",
+                "ceiling": "stone",
+                "furniture": [
+                    {"type": "table", "wall": "", "position": "center", "style": "large", "span": "", "rotation": 0, "count": 1, "arrangement": ""},
+                    {"type": "bookshelf", "wall": "north", "position": "", "style": "", "span": "partial", "rotation": 0, "count": 1, "arrangement": ""}
+                ],
+                "props": [
+                    {"type": "chandelier", "wall": "", "position": "center", "state": "", "count": 1},
+                    {"type": "chest", "wall": "", "position": "southwest", "state": "", "count": 1},
+                    {"type": "chest", "wall": "", "position": "southeast", "state": "", "count": 1},
+                    {"type": "painting", "wall": "east", "position": "center", "state": "", "count": 1},
+                    {"type": "rug", "wall": "", "position": "center", "state": "", "count": 1},
+                    {"type": "barrel", "wall": "", "position": "northwest", "state": "", "count": 3}
+                ],
+                "openings": [
+                    {"type": "door", "wall": "south", "position": "center", "style": "double", "width": 0, "height": 0},
+                    {"type": "window", "wall": "west", "position": "center", "style": "large", "width": 0, "height": 0}
+                ]
+            }
+        },
+        {
+            "name": "Medieval Tavern",
+            "prompt": "a medieval tavern with long tables and a fireplace",
+            "room": {
+                "width": 20,
+                "depth": 22,
+                "height": 7,
+                "style": "medieval",
+                "walls": "stone_brick",
+                "floor": "wood_dark",
+                "ceiling": "wood",
+                "furniture": [
+                    {"type": "table", "wall": "", "position": "center", "style": "tavern_long", "span": "", "rotation": 0, "count": 1, "arrangement": ""},
+                    {"type": "chair", "wall": "", "position": "center", "style": "simple", "span": "", "rotation": 0, "count": 4, "arrangement": "around_table"}
+                ],
+                "props": [
+                    {"type": "fireplace", "wall": "north", "position": "center", "state": "lit", "count": 1},
+                    {"type": "barrel", "wall": "", "position": "southwest", "state": "", "count": 3},
+                    {"type": "chandelier", "wall": "", "position": "center", "state": "", "count": 1}
+                ],
+                "openings": [
+                    {"type": "door", "wall": "south", "position": "center", "style": "archway", "width": 0, "height": 0},
+                    {"type": "window", "wall": "east", "position": "center", "style": "medium", "width": 0, "height": 0},
+                    {"type": "window", "wall": "west", "position": "center", "style": "medium", "width": 0, "height": 0}
+                ]
+            }
+        },
+        {
+            "name": "Grand Library",
+            "prompt": "a grand library with high ceilings",
+            "room": {
+                "width": 24,
+                "depth": 28,
+                "height": 10,
+                "style": "library",
+                "walls": "wood_panels",
+                "floor": "wood_dark",
+                "ceiling": "wood",
+                "furniture": [
+                    {"type": "bookshelf", "wall": "north", "position": "", "style": "", "span": "full", "rotation": 0, "count": 1, "arrangement": ""},
+                    {"type": "bookshelf", "wall": "east", "position": "", "style": "", "span": "full", "rotation": 0, "count": 1, "arrangement": ""},
+                    {"type": "bookshelf", "wall": "west", "position": "", "style": "", "span": "full", "rotation": 0, "count": 1, "arrangement": ""},
+                    {"type": "table", "wall": "", "position": "center", "style": "large", "span": "", "rotation": 0, "count": 1, "arrangement": ""},
+                    {"type": "chair", "wall": "", "position": "center", "style": "simple", "span": "", "rotation": 0, "count": 4, "arrangement": "around_table"}
+                ],
+                "props": [
+                    {"type": "chandelier", "wall": "", "position": "center", "state": "", "count": 1},
+                    {"type": "rug", "wall": "", "position": "center", "state": "", "count": 1}
+                ],
+                "openings": [
+                    {"type": "door", "wall": "south", "position": "center", "style": "double", "width": 0, "height": 0},
+                    {"type": "window", "wall": "south", "position": "left", "style": "large", "width": 0, "height": 0},
+                    {"type": "window", "wall": "south", "position": "right", "style": "large", "width": 0, "height": 0}
+                ]
+            }
+        },
+        {
+            "name": "Simple Bedroom",
+            "prompt": "a simple bedroom",
+            "room": {
+                "width": 12,
+                "depth": 14,
+                "height": 6,
+                "style": "rustic",
+                "walls": "plaster",
+                "floor": "wood_planks",
+                "ceiling": "wood",
+                "furniture": [
+                    {"type": "bed", "wall": "north", "position": "center", "style": "simple", "span": "", "rotation": 0, "count": 1, "arrangement": ""},
+                    {"type": "desk", "wall": "east", "position": "center", "style": "simple", "span": "", "rotation": 0, "count": 1, "arrangement": ""},
+                    {"type": "chair", "wall": "", "position": "east", "style": "simple", "span": "", "rotation": 270, "count": 1, "arrangement": ""}
+                ],
+                "props": [
+                    {"type": "torch", "wall": "west", "position": "center", "state": "", "count": 1},
+                    {"type": "chest", "wall": "", "position": "southwest", "state": "", "count": 1}
+                ],
+                "openings": [
+                    {"type": "door", "wall": "south", "position": "center", "style": "single", "width": 0, "height": 0},
+                    {"type": "window", "wall": "west", "position": "center", "style": "small", "width": 0, "height": 0}
+                ]
+            }
+        },
+        {
+            "name": "Dungeon Cell",
+            "prompt": "a dark dungeon cell",
+            "room": {
+                "width": 8,
+                "depth": 10,
+                "height": 5,
+                "style": "dungeon",
+                "walls": "stone_brick",
+                "floor": "stone_floor",
+                "ceiling": "stone_brick",
+                "furniture": [],
+                "props": [
+                    {"type": "torch", "wall": "east", "position": "center", "state": "", "count": 1},
+                    {"type": "crate", "wall": "", "position": "northwest", "state": "", "count": 1}
+                ],
+                "openings": [
+                    {"type": "door", "wall": "south", "position": "center", "style": "single", "width": 0, "height": 0}
+                ]
+            }
+        }
+    ]
+}
